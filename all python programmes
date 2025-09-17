@@ -1,0 +1,214 @@
+#basic hello world
+print("hello world")
+
+#nmae printing
+name=input("enter your name")
+print(name)
+
+#printing of two numbers
+num1=int(input("enter the first number"))
+num2=int(input("enter the second number"))
+print("first number",num1)
+print("second number",num2)
+
+#add of two numbers
+num1=int(input("enter the first number"))
+num2=int(input("enter the second number"))
+add=num1+num2
+print(add)
+
+#add two names
+name1=input("enter the first name")
+name2=input("enter the second name")
+add=name1+name2
+print(add)
+
+#swaping without 3rd variable
+a=int(input("enter the number"))
+b=int(input("enter the second number"))
+a=a-b
+b=b-a
+a=a+b
+print(a)
+print(b)
+
+#swaping of numbers using 3rd variable
+a=int(input("enter the number"))
+b=int(input("enter the second number"))
+temp=a
+a=b
+b=temp
+print(a)
+print(b)
+
+#type of integers
+i=10
+f=7.8
+b=True
+print(type(i))
+print(type(f))
+print(type(b))
+
+#list tuple set dict printing
+list = [1, 2, 3, 4]
+tup = (23, 45, 58, 22)
+set_var = {3, 5, 7, 9}          
+dict_var = {'name': 'bob', 'age': 30} 
+print(list)
+print(tup)
+print(set_var)
+print(dict_var)
+
+#avg of 3 numbers
+a = int(input("enter the number"))
+b = int(input("enter the number"))
+c = int(input("enter the number"))
+sum = a + b + c
+avg = sum / 3
+print(avg)
+
+#multi of 10
+a = int(input("enter the number"))
+mul = a * 10
+print(mul)
+
+#multi of two float num
+a = float(input("enter the number"))
+b = float(input("enter the number"))
+c = a*b
+print(c)
+
+#multi of 60
+a = int(input("enter the minutes"))
+sec = a * 60
+print(sec)
+
+#adding of two float numbers
+a = float(input("enter the number"))
+b = float(input("enter the number"))
+c = a + b
+print(c)
+
+#largest in the 3 numbers
+a = 29
+b = 45
+c = 12
+large = max(a, b, c)
+print(large)
+
+#odd or even in the natural numbers
+n = int(input("enter the natural number"))
+even = n * n  
+odd = n + 2 
+print(even)
+print(odd)
+
+# all math functions
+a = 10
+print("sum is =", a + b)
+print("sub is =", a - b)
+print("mult is =", a * b)
+print("div is =", a / b)
+
+#and or not commands
+a = 10
+b = 20
+if(a and b):
+    print("true for and command")
+elif(a or b):
+    print("true for or command")
+elif(not a):
+    print("true for not command")
+else:
+    print("not valid")
+
+#positive negitive numbers
+n = int(input("enter the number"))
+if(n>0):
+    print("n is a positive number")
+elif(n<0):
+    print("n is a negative number")
+elif(n==0):
+    print("n is equal to 0")
+else:
+    print("invalid")
+
+#even or odd
+n = int(input("enter the number"))
+if(n%2==0):
+    print("n is even number")
+else:
+    print("n is odd number")
+
+#div by 5 and 11
+n = int(input("enter the number"))
+if(n%5==0 and n%11==0):
+    print("n is divisible number")
+else:
+    print("not divisible")
+
+#atm card
+user="Unknownperson"
+pin=190725
+username=input("enter the user id")
+password=int(input("enter the password"))
+if(username==user and password==pin):
+    print("Access Granted")
+else:
+    print("Access Not Granted")
+
+
+#week days
+day=int(input("enter the number"))
+if(day==1):
+    print("Monday")
+elif(day==2):
+    print("Tuesday")
+elif(day==3):
+    print("Wednesday")
+elif(day==4):
+    print("Thursday")
+elif(day==5):
+    print("Friday")
+elif(day==6):
+    print("Saturday")
+elif(day==7):
+    print("Sunday")
+else:
+    print("invaild")
+
+
+#grades of a students
+marks=int(input("enter the marks"))
+if(marks>=90):
+    print("your grade is A")
+    print("Excellent")
+elif(marks>=70 and marks<=89):
+    print("your grade is B")
+    print("good")
+elif(marks>50 and marks<=69):
+    print("your grade is C")
+    print("Average")
+elif(marks>=40 and marks<=50):
+    print("your grade is D")
+    print("need improvement")
+else:
+    print("failed")
+
+#age of a person
+age=int(input("enter the age"))
+if(age<18):
+    print("child")
+elif(age>18 and age<60):
+    print("Adult")
+else:
+    print("senior citizen")
+
+#pass or fail of a student
+marks1=int(input("enter the marks obtained"))
+marks2=int(input("enter the marks obtained"))
+marks3=int(input("enter the marks obtained"))
+if(marks1>=35 and marks2>=50 and marks3>60):
+    print("passed exam")
+else:
+    print("failed")
